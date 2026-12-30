@@ -1,63 +1,65 @@
-<p align="center"><img src="bilder/icon.png" width="112" alt=""></p>
+<p align="center"><img src="images/icon.png" width="112" alt=""></p>
 
 <h1 align="center">MC Maps</h1>
 
-<p align="center">Weltkarte für deine Minecraft-Java-Welten. Läuft auf deinem PC, ohne Mod, ohne Server und ohne Konto.</p>
+<p align="center">A world map for your Minecraft Java worlds. Runs on your PC, with no mod, no server and no account.</p>
 
-<p align="center"><a href="../../releases/latest"><b>⬇ Neueste Version für Windows herunterladen</b></a></p>
+<p align="center"><a href="../../releases/latest"><b>⬇ Download the latest version for Windows</b></a></p>
 
-![Karte einer Beispielwelt mit gespeicherten Orten](bilder/karte.png)
+![Map of a sample world with saved places](images/karte.png)
 
-## Was MC Maps kann
+## What MC Maps can do
 
-- **Karte deiner Welt:** zeigt alles, was du schon erkundet hast, in Oberwelt, Nether und End.
-- **Welten automatisch finden:** normale Minecraft-Welten sowie Instanzen aus CurseForge, Modrinth, Prism und weiteren Launchern. Eine Laufwerks-Suche findet den Rest.
-- **Orte speichern:** Doppelklick auf die Karte, Namen eingeben, fertig. Mit Symbolen, Ebenen und Favoriten.
-- **Navigation:** Entfernung und Richtung zu deinen Orten.
-- **Mini-Map:** legt sich mit `Strg + Umschalt + M` als kleines Fenster über das Spiel.
-- **Teleport-Befehl:** Rechtsklick auf die Karte kopiert den passenden Befehl.
+- **Map of your world:** shows everything you have explored so far in the Overworld, the Nether and the End.
+- **Finds your worlds automatically:** regular Minecraft worlds and instances from CurseForge, Modrinth, Prism and other launchers. A drive search finds the rest.
+- **Save places:** double-click the map, enter a name, done. With icons, layers and favorites.
+- **Navigation:** distance and direction to your places.
+- **Mini-map:** press `Ctrl + Shift + M` to place a small map window over the game.
+- **Teleport command:** right-click the map to copy the matching command.
 
-<p align="center"><img src="bilder/mini-map.png" width="300" alt="Mini-Map als kleines Fenster"></p>
+<p align="center"><img src="images/mini-map.png" width="300" alt="Mini-map as a small window"></p>
 
-## Installieren
+> **Language:** The app itself is currently available in German only.
 
-1. Unter [Releases](../../releases/latest) die Datei `MC-Maps-Setup-….exe` herunterladen.
-2. Datei starten und dem Installer folgen. Administratorrechte sind nicht nötig.
-3. MC Maps öffnen. Die zuletzt gespielte Welt wird automatisch geladen.
+## Installation
 
-**Windows zeigt „Der Computer wurde durch Windows geschützt“?** Die App ist nicht signiert, deshalb kennt Windows den Herausgeber nicht. Lade sie nur von dieser Seite und vergleiche vor dem Start die Prüfsumme (siehe unten). Stimmt sie nicht überein, starte die Datei nicht und lösche sie. Stimmt sie, geht es über „Weitere Informationen“ → „Trotzdem ausführen“ weiter.
+1. Download `MC-Maps-Setup-….exe` from [Releases](../../releases/latest).
+2. Run the file and follow the installer. Administrator rights are not required.
+3. Open MC Maps. The world you played last is loaded automatically.
 
-**Voraussetzungen:** Windows 10 oder 11 (64 Bit) und Welten der Java Edition ab Minecraft 1.18. Bedrock-Welten werden nicht unterstützt.
+**Windows shows "Windows protected your PC"?** The app is not signed, so Windows does not know the publisher. Only download it from this page and compare the checksum before you run it (see below). If it does not match, do not run the file and delete it. If it matches, continue with "More info" → "Run anyway".
 
-## Gut zu wissen
+**Requirements:** Windows 10 or 11 (64-bit) and Java Edition worlds from Minecraft 1.18 or later. Bedrock worlds are not supported.
 
-- Position und neues Gelände erscheinen, sobald Minecraft die Welt speichert, also beim Autosave oder wenn du mit `Esc` pausierst.
-- Große Welten brauchen beim ersten Öffnen etwas Zeit. Danach werden nur geänderte Bereiche neu gezeichnet.
-- Die Mini-Map liegt über dem Spiel, wenn Minecraft im Fenster oder randlosen Fenster läuft.
+## Good to know
 
-## Datenschutz und Sicherheit
+- Your position and new terrain appear as soon as Minecraft saves the world, that is, on autosave or when you pause with `Esc`.
+- Large worlds take a while the first time you open them. After that, only changed areas are redrawn.
+- The mini-map stays on top of the game when Minecraft runs in a window or in borderless mode.
 
-- **Keine Internetverbindung nötig:** MC Maps sendet nichts ins Internet und lädt nichts nach. Es gibt keine Werbung, keine Statistik und kein Konto. Nur wenn du selbst ein Netzlaufwerk durchsuchst oder dort eine Welt öffnest, greift Windows auf dieses Laufwerk zu.
-- **Deine Welten werden nur gelesen**, nie verändert.
-- **Keine Zugangsdaten:** Für Spielernamen liest MC Maps nur die Namenslisten `usercache.json` und `usernamecache.json`, nicht die Kontodatei des Launchers.
-- **Lokal gespeichert:** Orte, Einstellungen, gefundene Weltordner und Kartenbilder liegen in `%APPDATA%\mc-maps`. Beim Deinstallieren bleiben sie erhalten. Wer alles entfernen will, löscht danach diesen Ordner.
+## Privacy and security
 
-### Prüfsumme vergleichen
+- **No internet connection needed:** MC Maps sends nothing to the internet and downloads nothing. There are no ads, no statistics and no account. Only if you search a network drive yourself or open a world there does Windows access that drive.
+- **Your worlds are only read**, never changed.
+- **No login data:** To show player names, MC Maps only reads the name lists `usercache.json` and `usernamecache.json`, not the launcher's account file.
+- **Stored locally:** Places, settings, world folders that were found and map images are kept in `%APPDATA%\mc-maps`. They stay there when you uninstall the app. To remove everything, delete this folder afterwards.
 
-Die SHA-256-Prüfsumme steht in den Versionshinweisen jeder Version. In PowerShell:
+### Compare the checksum
+
+The SHA-256 checksum is listed in the release notes of each version. In PowerShell:
 
 ```powershell
 Get-FileHash "$HOME\Downloads\MC-Maps-Setup-2.1.0.exe"
 ```
 
-## Fehler melden
+## Report a problem
 
-Bitte unter [Issues](../../issues) mit Version, Minecraft-Version und einer kurzen Beschreibung. Achte bei Screenshots darauf, dass keine privaten Ordnernamen oder Koordinaten zu sehen sind, und lade nie den Ordner `%APPDATA%\mc-maps` hoch.
+Please use [Issues](../../issues) and include the app version, your Minecraft version and a short description. Make sure your screenshots do not show private folder names or coordinates, and never upload the `%APPDATA%\mc-maps` folder.
 
-## Nutzung
+## Terms
 
-MC Maps ist kostenlos. Der Quellcode ist nicht öffentlich. Es gelten die [Nutzungsbedingungen](NUTZUNGSBEDINGUNGEN.md). Hinweise zu verwendeten Open-Source-Komponenten liegen im Installationsordner in `THIRD-PARTY-LICENSES.txt`.
+MC Maps is free of charge. The source code is not public. The [Terms of Use](TERMS.md) apply. Notices for the open-source components are in `THIRD-PARTY-LICENSES.txt` in the installation folder.
 
 ---
 
-<sub>NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.<br>MC Maps ist kein offizielles Minecraft-Produkt und steht in keiner Verbindung zu Mojang oder Microsoft.</sub>
+<sub>NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.</sub>
